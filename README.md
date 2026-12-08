@@ -153,7 +153,9 @@ bundle install
 ```
 
 Copy `fastlane/.env.example` to `fastlane/.env.default` and fill in the App Store
-Connect team API key's Key ID, Issuer ID, and absolute `.p8` path. Keep the key
+Connect team API key's Key ID, Issuer ID, and absolute `.p8` path. Also set
+`SPECTTY_APP_IDENTIFIER` to the existing app bundle ID and `SPECTTY_TEAM_ID`
+to its signing team ID. Keep the key
 outside this repository with file permissions `600`. The local credentials and
 build output are ignored by Git. Xcode must be signed into the development team
 for automatic signing.

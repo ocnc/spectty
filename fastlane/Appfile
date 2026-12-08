@@ -1,2 +1,2 @@
-app_identifier "com.oceancheung.spectty-terminal"
-team_id "T3755V9556"
+app_identifier ENV.fetch("SPECTTY_APP_IDENTIFIER")
+team_id ENV.fetch("SPECTTY_TEAM_ID")

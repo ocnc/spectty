@@ -25,7 +25,7 @@ platform :ios do
       scheme: "Spectty",
       configuration: "Release",
       export_method: "app-store",
-      export_team_id: "T3755V9556",
+      export_team_id: ENV.fetch("SPECTTY_TEAM_ID"),
       export_options: { signingStyle: "automatic" },
       xcargs: "-allowProvisioningUpdates",
       export_xcargs: "-allowProvisioningUpdates",

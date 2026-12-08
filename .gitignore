@@ -40,3 +40,4 @@ build/
 fastlane/report.xml
 fastlane/README.md
 !Gemfile.lock
+fastlane/Preview.html
